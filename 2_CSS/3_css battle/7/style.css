@@ -1,0 +1,33 @@
+:root {
+  --color1: #5c434c;
+  --color2: #f09462;
+  --color3: #f5d6b4;
+}
+
+body {
+  background-color: var(--color1);
+  margin: 10px;
+  padding: 0;
+  width: 90vw;
+  height: 90vh;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+div {
+  width: 150px;
+  height: 150px;
+  background-color: black;
+  margin-left: 20px;
+  border-radius: 200px 0 0 0;
+}
+
+.orange {
+  background-color: var(--color2);
+}
+
+.white {
+  background-color: var(--color3);
+}

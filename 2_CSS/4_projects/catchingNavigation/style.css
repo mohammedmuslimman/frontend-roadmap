@@ -1,0 +1,208 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lato", "Franklin Gothic Medium", "Arial Narrow", Arial,
+    sans-serif;
+  font-size: 3rem;
+  transition: all 500ms ease-out;
+}
+
+.back {
+  position: fixed;
+  top: 40px;
+  left: 40px;
+  width: 100px;
+  transition: all 500ms ease-out;
+}
+
+.back ul {
+  display: block;
+  margin-bottom: 0;
+  list-style: none;
+}
+
+.back ul li {
+  white-space: nowrap;
+}
+
+.back a {
+  text-decoration: none;
+}
+
+.back .nav-history {
+  padding-left: 40px;
+  padding-top: 20px;
+  pointer-events: none;
+}
+
+.back .nav-history li {
+  margin-top: 7px;
+}
+
+.back .nav-history li::after {
+  background: #e8eaed;
+  content: "";
+  position: absolute;
+  left: 12px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  transform: scale(0.9);
+}
+
+.back .nav-history li:not(:last-child)::before {
+  background: #e8eaed;
+  content: "";
+  position: absolute;
+  left: 17px;
+  margin-top: 10px;
+  width: 2px;
+  height: 28px;
+}
+
+.back .nav-history li.active {
+  pointer-events: none;
+}
+
+.back .nav-history li.active::after {
+  background: #e8eaed;
+}
+
+.back .nav-history li.active a {
+  color: #5a667f;
+}
+
+.back .nav-history li a {
+  color: #418ad8;
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.back .nav-history li a:hover {
+  color: #2bb2ff;
+}
+
+.back .nav-links {
+  position: absolute;
+  transform: translateY(-10px);
+  margin-top: 20px;
+  padding-left: 12px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.back .nav-links li:not(:last-child) {
+  margin-bottom: 5px;
+}
+
+.back .nav-links li a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #c8ccd4;
+}
+
+.back .nav-links li a:hover {
+  color: #9098a9;
+}
+
+.back:hover {
+  width: auto;
+}
+
+.back:hover .menu-back {
+  transform: translateY(0);
+}
+
+.back:hover .btn-back div {
+  background: rgba(65, 138, 216, 0.25);
+  transition: all 500ms ease-out;
+}
+
+.back:hover .btn-back span {
+  transform: translateX(0);
+  opacity: 1;
+  transition: all 500ms ease-out;
+}
+
+.back:hover .nav-history {
+  transform: translateY(0);
+  pointer-events: auto;
+  transition: all 500ms ease-out;
+}
+
+.back:hover .nav-history li {
+  margin-bottom: 8px;
+  transition: all 500ms ease-out;
+}
+
+.back:hover .nav-history li:after {
+  background: #418ad8;
+  transform: translateY(6px);
+  transition: all 500ms ease-out;
+}
+
+.back:hover .nav-history li.active::after {
+  background: #5a667f;
+  transition: all 500ms ease-out;
+}
+
+.back:hover .nav-history li a {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 500ms ease-out;
+}
+
+.back:hover .nav-links {
+  position: relative;
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  transition: all 500ms ease-out;
+}
+
+.btn-back {
+  display: inline-block;
+}
+
+.btn-back div {
+  position: relative;
+  top: 6px;
+  z-index: 1;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e8eaed;
+  float: left;
+}
+
+.btn-back div span {
+  position: absolute;
+  bottom: -2px;
+  left: -1px;
+  font-size: 2.8rem;
+}
+
+.btn-back div + span {
+  display: inline-block;
+  color: #418ad8;
+  margin-left: 10px;
+  line-height: 30px;
+  opacity: 0;
+  transform: translateX(-20px);
+}
+
+.btn-back:hover div + span {
+  color: #2b7cd2;
+}
+
+.btn-back:hover .menu-back {
+  opacity: 1;
+  transition: all 500ms ease-out;
+}
+
+.back:hover .btn-back div > span {
+  transform: rotatey(180deg);
+  transition: all 500ms ease-out;
+}

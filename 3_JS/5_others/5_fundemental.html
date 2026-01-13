@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let message = "Peace be upon you. ",
+        age = prompt("how old are you", 20); // comma to multi variable (camelCase)
+      const USER = "mohammed"; //variable (UPPER_CASE)
+      console.log(`my Name:${USER}, my Age:${age}`);
+      console.log(message); // this is statement
+      let number = 20.5; // Number
+      console.log(1 / 0); //infinity
+      console.log(number / "one"); //Nan
+      console.log(`I am Muslim ${message}.${"(message)"}`); //`${backticks}`
+      let empty = null; //null
+      let un; //undefined
+      console.log(typeof console.log);
+      console.log(typeof Math); // typeof() to know the datatype
+      //primitive datatype : number , bigint , string , boolean , null , undefined , symbol
+      // non-primitive datatype:object
+      confirm("are you muslim"); // ok -> true  cancel-> false
+      const convertString = String(number); //convert number to string
+      console.log(typeof convertString);
+      console.log(number / "1"); //20.5 convert string to number with / , * , - without +
+      let convertNumber = Number("20"); //convert string to number
+      console.log(typeof convertNumber);
+      // false -> boolean(0) boolean("") true -> boolean(1) boolean(" ") boolean("0") boolean("muslim")
+      console.log(22 % 3); // reminder 22 / 3 -> 1
+      console.log(22 ** 3); // exponentiation or power 22*22*22 -> 10648
+      var s = "str",
+        S = "ing";
+      console.log(s + S); // merges -> string
+      console.log(1 + 1 + "1"); // 21
+      console.log(+true); // 1
+      console.log(+""); //0
+      var a, b, c;
+      a = b = c = 20; //a=20 b=20 c=20
+      var num = 15;
+      num += 5; // num = num + 5
+      console.log(num); //20
+      var num = 5;
+      num *= 2 + 2; // num *=5  -> num = num * 5
+      console.log(num); //20;
+      // (2==1) -> false (2>1) -> true ('a' != 'A') ->true ('2'==2)->true (false==0) -> true
+      // == compare between value only but === strict equal compare between type & value (false === 0) false (null ==undefined) -> true (null === undefined)->false
+      let gender = prompt("what is your gender ->[male/female]");
+      if (gender.toLowerCase() == "male") {
+        alert("welcome man");
+      } else if (gender.toLowerCase() == "female") {
+        alert("welcome woman");
+      } else {
+        alert("welcome. your input wrong");
+      }
+      let height = prompt("what your height ->[cm] ");
+      var result =
+        height <= 150
+          ? "small"
+          : height > 150 && height <= 190
+          ? "normal"
+          : height > 190
+          ? "big"
+          : "input wrong [should number]";
+      alert(result);
+      let nullish = "liGn000t000";
+      console.log(nullish ?? "liGn0t0"); // nullish operator if undefined or null will work
+      var counter = 1;
+      while (counter <= 10) {
+        console.log(counter + "-");
+        if (counter == 3) break;
+        counter++;
+      }
+      for (var counter = 10; counter > 0; counter--) {
+        if (counter == 3 || counter == 2 || counter == 1) continue;
+        console.log(counter + "-");
+      }
+      main: for (let a = 1; a <= 3; a++) {
+        for (let b = 1; b <= 3; b++) {
+          if (b == 3) break main;
+          console.log(a + "" + b + "-");
+        }
+      }
+      var x = 3;
+      switch (x) {
+        case 1:
+          console.log("one");
+          break;
+
+        case 2:
+          console.log("two");
+          break;
+
+        case 3:
+          console.log("three");
+          break;
+        default:
+          console.log("the number is less than one OR greater than 3");
+          break;
+      }
+      function infoAboutCoder(name, age, gender, height, weight, region) {
+        return `my Name : ${name} , my Age : ${age} , iam ${
+          height + "cm"
+        } and ${weight + "kg"} , ${region} al hamd llah.`;
+      }
+      console.log(infoAboutCoder("mohammed", 20, "male", 0, 0, "Muslim"));
+      let aboutCoder = (name, age, gender, height, weight, region) =>
+        `my Name : ${name} , my Age : ${age} , iam ${height + "cm"} and ${
+          weight + "kg"
+        } , ${region} al hamd llah.`;
+      console.log(aboutCoder("mohammed", 20, "male", 0, 0, "Muslim"));
+    </script>
+  </body>
+</html>

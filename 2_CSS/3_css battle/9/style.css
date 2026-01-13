@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #09042a;
+}
+
+section {
+  width: 150px;
+  height: 150px;
+  background-color: #7b3f61;
+  border-radius: 50%;
+}
+
+.circle-one {
+  transform: translate(200%, 150%);
+  background-color: #e78481;
+}
+.circle-two {
+  transform: translate(128%, 50%);
+  overflow: hidden;
+}
+
+.circle-three {
+  transform: translate(70%, 0%);
+  background-color: #09042a;
+}
+
+/* the idea : overflow:hidden */

@@ -1,0 +1,143 @@
+/* external stylesheets */
+h1 {
+  text-align: center;
+  background-color: aqua;
+  background: linear-gradient(aqua, lightskyblue);
+  text-shadow: 10px 5px 5px blue, 0px 5px 10px white;
+} /* x y z color */
+h1:hover {
+  box-shadow: 2px 4px 6px aquamarine;
+  animation: 12s linear 0s infinite running rotate;
+}
+
+#muslim {
+  background-color: lightblue;
+  color: white;
+  background-image: url("koran.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+.age {
+  background-color: burlywood;
+  color: bisque;
+}
+
+body {
+  background-color: black;
+  background: linear-gradient(to bottom, #0003f5, #00ffff);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+p {
+  color: #00ff71;
+}
+
+pre {
+  height: 400px;
+  font-family: Impact, "Arial Narrow Bold", sans-serif;
+  font-weight: 900px;
+  font-size: 70px;
+  text-decoration: lightskyblue underline 1px;
+  border-style: solid;
+  border-width: 6px;
+  border-color: #00ffff;
+  border-left-color: lightskyblue;
+  border-bottom-color: #00ffff;
+  border-radius: 10px;
+  border-bottom-width: 200px;
+  padding: 0px;
+  margin: 50px;
+  margin-top: 40px;
+  float: left;
+  position: static;
+  top: 199px;
+  bottom: 199px;
+  transform: skewX(8deg); /* translate px rotate skew deg scale number */
+  animation: move;
+  animation-play-state: running;
+  animation-iteration-count: 4;
+  animation-delay: 1s;
+  animation-timing-function: ease-out; /* start fast and  slow */
+  animation-duration: 20s;
+  /* animation:20s ease-out 1s 4 running move; */
+}
+
+@keyframes move {
+  from {
+    margin-left: -10px;
+  }
+  to {
+    margin-left: 50px;
+  }
+  0% {
+    background-color: red;
+  }
+  50% {
+    background-color: white;
+  }
+  100% {
+    background-color: black;
+  }
+}
+
+@keyframes rotate {
+  100% {
+    opacity: 0;
+    transform: rotateX(360deg);
+  }
+}
+
+a:link {
+  color: orange;
+}
+a:visited {
+  color: orangered;
+}
+a:hover {
+  color: brown;
+}
+a:active {
+  color: lightskyblue;
+} /* this when i hold on the link */
+
+li {
+  color: green;
+}
+li:nth-child(1) {
+  background-color: red;
+}
+li:nth-child(even) {
+  background-color: white;
+}
+li:nth-child(3n) {
+  background-color: black;
+}
+
+.fa-facebook {
+  color: blue;
+  font-size: 50px;
+}
+
+table {
+  background: linear-gradient(green, brown);
+  border-radius: 20px;
+  border: 3px solid rgb(66, 56, 53);
+}
+table tr {
+  border: 2px solid olivedrab;
+  border-radius: 20px;
+}
+table td {
+  border: 1px solid olive;
+  border-radius: 20px;
+}
+table caption {
+  border: 1px double white;
+  color: white;
+  margin-bottom: -2px;
+  border-radius: 40px;
+  border-bottom: 5px solid rgb(134, 127, 126);
+  border-top: 5px solid rgb(134, 127, 126);
+}

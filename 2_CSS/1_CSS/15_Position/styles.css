@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+.parent {
+  width: 300px;
+  height: 3000px;
+  background-color: blueviolet;
+  border: 3px solid #000;
+}
+.relative {
+  background-color: #aaa;
+  width: 100px;
+  height: 100px;
+  position: relative;
+  left: 330px;
+  top: 100px;
+}
+.absolute {
+  background-color: #cdc;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  left: 470px;
+  top: 100px;
+}
+.fixed {
+  background-color: #eee;
+  width: 100px;
+  height: 100px;
+  position: fixed;
+  left: 400px;
+  top: 100px;
+}
+.sticky {
+  background-color: #fff;
+  width: 100px;
+  height: 100px;
+  position: sticky;
+  top: 100px;
+  left: 400px;
+}

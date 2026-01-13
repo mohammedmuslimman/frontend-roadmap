@@ -1,0 +1,85 @@
+body {
+  background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+  font-family: sans-serif;
+  padding:0;
+  margin:0;
+  width: 100vw;
+  overflow-x: hidden;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 40px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+h2 {
+  position: relative;
+  font-size: 25px;
+  color: #550000;
+}
+img {
+  vertical-align: middle;
+  opacity: 0.7;
+}
+
+.established {
+  font-style: italic;
+}
+
+h1,
+h2,
+p {
+  text-align: center;
+}
+
+.menu {
+  width: 70%;
+  background-color: burlywood;
+  padding: 11px;
+}
+hr {
+  height: 2px;
+  background-color: brown;
+  border-color: brown;
+}
+
+.bottom-line {
+  margin-top: 25px;
+}
+
+h1,
+h2 {
+  font-family: Impact, serif;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+  font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+  font-size: 14px;
+}
+.address {
+  margin-bottom: 5px;
+}
+a {
+  color: #000;
+}
+a:visited {
+  color: #fff;
+}
+a:hover {
+  color: #333;
+}
+a:active {
+  color: #ccc;
+}

@@ -1,0 +1,31 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 100px 0;
+}
+
+.right {
+  background-color: #f3ac3c;
+  margin-left: 100px;
+  z-index: 3;
+}
+.middle {
+  background-color: #998235;
+  z-index: 2;
+}
+.left {
+  background-color: #1a4341;
+  margin-right: 100px;
+  z-index: 1;
+}

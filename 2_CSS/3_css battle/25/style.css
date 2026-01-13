@@ -1,0 +1,19 @@
+body {
+  background-color: #62374e;
+  margin: 50px;
+}
+
+div {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: #fdc57b;
+}
+
+.r {
+  right: 50px;
+}
+
+.b {
+  bottom: 50px;
+}

@@ -1,0 +1,26 @@
+h1 {
+  color: mediumturquoise;
+  border-style: solid;
+  border-color: aqua;
+  text-align: center;
+}
+h2 {
+  color: rgb(114, 113, 114);
+  text-align: center;
+}
+h3 {
+  color: rgba(5, 4, 3, 0.6);
+  text-align: center;
+}
+h4 {
+  color: #0f0f0f;
+  text-align: center;
+}
+h5 {
+  color: hsl(108, 78%, 43%);
+  text-align: center;
+}
+h6 {
+  background-color: mediumspringgreen;
+  text-align: center;
+}

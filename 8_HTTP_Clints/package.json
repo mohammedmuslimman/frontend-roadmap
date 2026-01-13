@@ -1,0 +1,14 @@
+{
+  "name": "http_clints",
+  "version": "1.0.0",
+  "main": "axiois.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "axios": "^1.7.7"
+  }
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="add">
+      <h2 id="h2">We are Muslims</h2>
+    </div>
+    <script>
+      const addDiv = document.getElementById(`add`);
+      const h2 = document.getElementById(`h2`);
+      const p = document.createElement(`p`);
+      p.innerHTML = `Peace be upon you.`;
+      h2.after(p);
+      addDiv.append(`the last child in div`);
+
+      const div2 = addDiv.cloneNode(true);
+      console.log(div2);
+    </script>
+
+    <input type="text" name="fName" id="f-name" placeholder="firstName" />
+    <script>
+      const fName = document.getElementById(`f-name`);
+      for (let name of fName.attributes) {
+        console.log(`${name.name} : ${name.value}`);
+      }
+    </script>
+
+    <input type="submit" name="" id="btn-send" />
+    <script>
+      const btnSend = document.getElementById(`btn-send`);
+      if (btnSend) {
+        btnSend.setAttribute(`name`, `send`);
+        btnSend.setAttribute(`value`, `S->end`);
+      }
+    </script>
+    <p>
+      <a href="https://www.javascripttutorial.net" target="_blank" id="js"
+        >JavaScript Tutorial
+      </a>
+    </p>
+    <script>
+      const link = document.getElementById(`js`);
+      console.log(link.getAttribute(`href`));
+      link.removeAttribute(`target`);
+      console.log(link.hasAttribute(`target`));
+    </script>
+
+    <p id="style-1">I am muslim</p>
+    <p id="style-2">I am muslim</p>
+    <p id="style-3">I am muslim</p>
+    <p id="style-4">I am muslim</p>
+    <script>
+      document.getElementById(`style-1`).style.background = `black`;
+      document.getElementById(`style-1`).style.color = `gold`;
+
+      document.getElementById(
+        `style-2`
+      ).style.cssText = `background:gold;color:black;`;
+
+      document
+        .getElementById(`style-3`)
+        .setAttribute(`style`, `background:black;color:gold;`);
+
+      const style4 = document.getElementById(`style-4`);
+      function css(element, styles) {
+        for (let property in styles) {
+          console.log(property);
+          element.style[property] = styles[property];
+        }
+      }
+      css(style4, { background: `gold`, color: `black` });
+    </script>
+  </body>
+</html>

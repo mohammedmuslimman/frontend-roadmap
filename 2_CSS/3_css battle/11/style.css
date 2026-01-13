@@ -1,0 +1,18 @@
+body {
+  margin: 50px 0 0 50px;
+  background-color: #62306d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+div {
+  width: 100px;
+  height: 100px;
+  background-color: #f7ec7d;
+  border-radius: 0 0 50px 50px;
+}
+.top {
+  transform: translateY(-100%) rotate(180deg);
+}

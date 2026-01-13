@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.bg-image {
+  width: 100%;
+  height: 100vh;
+  background: url("image.jpg");
+  background-position: center;
+  background-attachment: fixed;
+  background-size: 160%;
+}
+
+.container {
+  padding: 10%;
+  background-color: skyblue;
+}
+
+h1 {
+  font-size: 50px;
+  text-align: center;
+  color: #555555;
+}
+
+p {
+  font-size: 13px;
+  color: #999999;
+  text-align: center;
+}

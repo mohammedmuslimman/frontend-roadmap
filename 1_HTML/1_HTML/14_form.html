@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>forms html</title>
+    <style>
+      input[class="email"] {
+        background: lightslategray;
+        border: 4px solid blue;
+        border-radius: 20px;
+      }
+      input[class="submit"] {
+        background: lightgreen;
+      }
+      input::placeholder {
+        color: lightgreen;
+      }
+    </style>
+  </head>
+  <body>
+    <input class="email" type="email" placeholder="email input." />
+    <input class="submit" type="submit" />
+    <textarea ></textarea>
+    <form target="_blank" method="get">
+      <fieldset>
+        <legend>form elements</legend>
+        <label for="text">text input</label>
+        <input type="text" id="text" name="text_variable" />
+        <br />
+        <br />
+        <label for="select">choose the language</label>
+        <select id="select" name="select_variable">
+          <option value="HTML">HTML</option> 
+          <option value="CSS">CSS</option>
+          <option value="JS">Javascript</option>
+          <option value="PHP">PHP</option>
+        </select>
+        <br />
+        <br />
+        <button type="button" onclick="alert(`And peace be upon you and God's mercy and blessings.`)">
+          Peace be upon you.
+        </button>
+        <br />
+        <br />
+        <label for="browsers_list"> browsers list</label><br />
+        <input list="browsers" id="browsers_list" name="list_variable" />
+        <datalist id="browsers">
+          <option value="IE">Internet Explorer</option>
+          <option value="Chrome">Chrome</option>
+          <option value="Safari">Safari</option>
+          <option value="Opera">Opera</option>
+          <option value="FireFox">FireFox</option>
+        </datalist>
+      </fieldset>
+      <fieldset>
+        <legend>input type and attributes</legend>
+                <input type="button">
+                <input type="checkbox"> 
+                <input type="color">
+                <input type="date">
+                <input type="datetime-local">
+                <input type="email">
+                <input type="file">
+                <input type="hidden">
+                <input type="image">
+                <input type="month">
+                <input type="number">
+                <input type="password">
+                <input type="radio">
+                <input type="range">
+                <input type="reset">
+                <input type="search">
+                <input type="submit">
+                <input type="tel">
+                <input type="text">
+                <input type="time">
+                <input type="url">
+                <input type="week"> 
+        <label for="name">Name</label>
+        <input type="text" id="name" name="Name" />
+        <label for="pass">Password</label>
+        <input
+          type="password"
+          id="pass"
+          name="Password"
+          size="18"
+          maxlength="18"
+        />
+        <br />
+        <p>choose your language</p>
+        <input type="radio" id="r1" name="language" value="HTML" />
+        <label for="r1">HTML</label>
+        <br />
+        <input type="radio" id="r2" name="language" value="CSS" />
+        <label for="r2">CSS</label>
+        <br />
+        <input type="radio" id="r3" name="language" value="JS" checked />
+        <label for="r3">Javascript</label>
+        <br />
+        <p>choose your lang</p>
+        <input type="checkbox" id="c1" name="lang1" value="HTML" checked />
+        <label for="c1">HTML</label>
+        <br />
+        <input type="checkbox" id="c2" name="lang1" value="CSS" checked />
+        <label for="c2">CSS</label>
+        <br />
+        <input type="checkbox" id="c3" name="lang1" value="JS" />
+        <label for="c3">Javascript</label>
+        <br /><br />
+        <input
+          type="button"
+          onclick="alert('peace upon you muslim')"
+          value="peace upon you muslims"
+          autofocus
+        />
+        <br /><br />
+        <label for="color">choose color</label>
+        <input type="color" id="color" name="Color" />
+        <br /><br />
+        <label for="email">Email</label>
+        <input type="email" id="email" name="Email" />
+        <br /><br />
+        <label for="file">upload image file</label>
+        <input type="file" id="file" name="File" accept="image/*" multiple />
+        <br />
+        <br />
+        <input
+          type="number"
+          placeholder="Number"
+          name="Number"
+          value="100"
+          min="100"
+          max="1000"
+        />
+        <br /><br />
+      </fieldset>
+      <fieldset>
+        <legend>submit</legend>
+        <input type="submit" />
+        <input type="reset" />
+        <input
+          type="image"
+          src="../images/send.gif"
+          width="70px"
+          height="13px"
+          title="send"
+        />
+      </fieldset>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+:root {
+  --background: #6867d4;
+  --odd: #7bafde;
+  --even: #000039;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--background);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.one {
+  width: 50px;
+  height: 90px;
+  background-color: var(--odd);
+  transform: skew(0, 27deg);
+}
+
+.two,
+.four {
+  background-color: var(--even);
+  width: 100px;
+  height: 90px;
+  transform: skew(0, -27deg) translate(0, -12px);
+}
+
+.three {
+  width: 100px;
+  height: 200px;
+  background-color: var(--odd);
+  transform: skew(0, 27deg) translate(0, -21px);
+}
+
+.five {
+  width: 50px;
+  height: 90px;
+  background-color: var(--odd);
+  transform: skew(0, 27deg) translate(0, -25px);
+}

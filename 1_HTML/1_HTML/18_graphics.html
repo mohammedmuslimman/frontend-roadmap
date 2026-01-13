@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>graphics html</title>
+    <style>
+      svg {
+        border: 3px solid cornflowerblue;
+        background-color: black;
+      }
+
+      canvas {
+        border: 3px solid cadetblue;
+      }
+    </style>
+  </head>
+  <body>
+    
+    <svg style="width: 200; height: 200" preserveAspectRatio="meet">
+      <circle
+        cx="100"
+        cy="100"
+        r="50"
+        fill="orange"
+        stroke="gray"
+        stroke-width="10"
+      ></circle>
+    </svg>
+    <svg style="width: 200; height: 200">
+      <rect
+        x="30"
+        y="50"
+        rx="0"
+        ry="0"
+        fill="green"
+        width="150"
+        height="100"
+        stroke="gold"
+        stroke-width="5"
+        opacity="0.7"
+        preserveAspectRatio="meet"
+      ></rect>
+    </svg>
+    <svg width="300" height="200">
+      <polygon
+        points="100, 10 40 , 198 190, 78 10 ,78 160, 198"
+        fill="lime"
+        stroke="purple"
+        stroke-width="5"
+        fill-rule="evenodd"
+        preserveAspectRatio="meet"
+      ></polygon>
+    </svg>
+    <!-- canvas  -->
+    <canvas id="one" width="500" height="300"></canvas>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+body {
+  background-color: #5d3a3a;
+  margin: 0;
+}
+
+div {
+  background-color: #85e08a;
+  width: 200px;
+  height: 200px;
+}
+div:hover {
+  transition: 3s ease-in;
+  width: 100vw;
+  height: 100vh;
+}

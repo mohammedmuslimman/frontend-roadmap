@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let user = {
+        "first Name": "mohammed",
+        "last Name": "mohammed",
+        age: 20,
+        for: "loop", //can use special name
+        10: "ten", // can start by number
+      };
+      console.log(user.age);
+      user.gender = "male";
+      console.log(user);
+      delete user.gender;
+      console.log(user["first Name"]);
+      var key = prompt("enter the key", "gender");
+      var value = prompt("enter the value of key", "male");
+      user[key] = value; //user[key]
+      console.log(user);
+      function makeCar(name, model) {
+        return {
+          name,
+          model,
+        };
+      }
+      var carOne = makeCar("liGn0t0", 2025);
+      console.log(carOne);
+      console.log("age" in user); // should be "age" not age -> error
+      for (let key in user) {
+        console.log(user[key]); //user[key]
+      }
+      let ordered = {
+        20: "twenty",
+        10: "ten",
+        30: "thirty",
+      };
+      for (let key in ordered) {
+        console.log(key); // will ordered 10 20 30
+      }
+      var grandfather = {
+        uncle: "",
+        father: {
+          son: "mohammed"
+        },
+      };
+      console.log(grandfather.father.son);
+      let copy = structuredClone(user);
+      console.log(copy);
+      var obj = {
+        name: "mohammed",
+        sayHi() {
+          return `welcome ${this.name}`; // this refer to obj
+        },
+      };
+      console.log(obj.sayHi); // sayHi() not sayHi -> sayHI(){return(`welcome ${this.name}`);}
+    </script>
+  </body>
+</html>

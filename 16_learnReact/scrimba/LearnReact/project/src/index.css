@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Hanken Grotesk", Arial, sans-serif;
+  background-color: #1c1c1c;
+  color: #ffffff;
+  padding: 20px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+header,
+section,
+figure,
+article,
+button {
+  max-width: 700px;
+}
+header {
+  text-align: center;
+}
+
+header > h1 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #0000ff;
+}
+
+header > p {
+  font-size: 0.875rem;
+}
+
+.won {
+  background-color: #00ee00;
+  border-radius: 21px;
+  color: #1c1c1c;
+  margin-top: 30px;
+  width: 100%;
+}
+.lose {
+  background-color: #ee0000;
+  border-radius: 21px;
+  color: #1c1c1c;
+  margin-top: 30px;
+  width: 100%;
+}
+
+section > h2 {
+  color: #1c1c1c;
+  font-size: 1.5rem;
+  margin: 5px;
+  padding-block: 15px;
+  padding-inline: 100px;
+}
+
+figure {
+  margin-block: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  justify-content: center;
+}
+
+span.languages {
+  border-radius: 3px;
+  padding: 4.5px;
+  position: relative;
+}
+span.languages.lost::before {
+  content: "💀";
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  font-size: 0.85rem;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+article {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  width: 100%;
+}
+
+article > span {
+  height: 40px;
+  width: 12%;
+  background-color: #323232;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.125rem;
+  border-bottom: 1px solid #00ee00;
+}
+
+figure > button {
+  height: 35px;
+  width: 35px;
+  background-color: #1c1c1c;
+  color: #e4eaf3;
+  border-radius: 7px;
+  cursor: pointer;
+}
+figure > button.correct {
+  background-color: #00ee00;
+}
+figure > button.wrong {
+  background-color: #ee0000;
+}
+figure > button:disabled {
+  cursor: auto;
+  opacity: 0.1;
+}
+
+main > button {
+  height: 50px;
+  width: 220px;
+  background-color: #1c1c1c;
+  color: #00ee00;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-block: 7px;
+  width: 50%;
+}
+main > button > span {
+  color: #ee0000;
+}
+main > button:hover {
+  color: #e4eaf3;
+  box-shadow: none;
+  span {
+    color: #e4eaf3;
+  }
+}

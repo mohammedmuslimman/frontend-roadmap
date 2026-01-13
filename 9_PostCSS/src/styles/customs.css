@@ -1,0 +1,4 @@
+@custom-selector :--main-heading h1, h2, h3;
+@custom-media --small (width < 360px);
+@custom-media --medium (min-width: 360px) and (max-width: 720px);
+@custom-media --big (width > 720px);

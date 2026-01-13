@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #0b2429;
+}
+
+section {
+  width: 0; height: 0;
+  border: 200px solid #f3ac3c;
+  border-right-color: transparent;
+  border-bottom-color: transparent;
+}
+section:hover {
+  transition: 3s ease-in;
+  width: 11%;
+  height: 11%;
+}

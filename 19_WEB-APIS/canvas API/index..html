@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <canvas id="myCanvas" width="500" height="500"></canvas>
+    <script>
+      // الحصول على العنصر canvas
+      var canvas = document.getElementById("myCanvas");
+      var ctx = canvas.getContext("2d");
+
+      // رسم مستطيل
+      ctx.fillStyle = "blue"; // تحديد اللون
+      ctx.fillRect(50, 50, 200, 100); // رسم المستطيل (x, y, width, height)
+
+      // رسم دائرة
+      ctx.beginPath(); // بداية الرسم
+      ctx.arc(300, 200, 50, 0, Math.PI * 2); // رسم دائرة (x, y, radius, startAngle, endAngle)
+      ctx.fillStyle = "green"; // تحديد اللون
+      ctx.fill(); // ملء الدائرة باللون
+    </script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>flash,video,audio</title>
+  </head>
+  <body>
+    <video
+      src="../2_child/VID_٢٠٢٢١١٠٨٢٠٤٣٢٣.mp4"
+      poster="child/p_lang.jpg"
+      width="400"
+      height="320"
+      preload="metadata"
+      controls
+      loop
+    >
+      <p>a video of programming languages</p> 
+    </video>
+    <video
+      poster="../2_child/p_lang.jpg"
+      width="400"
+      height="320"
+      preload="none"
+      controls="controls"
+      loop="loop"
+    >
+      <source src="../2_child/VID_٢٠٢٢١١٠٨٢٠٤٣٢٣.mp4" type="video/mp4" />
+      <source src="../2_child/VID_٢٠٢٢١١٠٨٢٠٤٣٢٣.mp4" type="video/webm" />
+      <p>a video of programming languages</p>
+    </video>
+    <audio src="../2_child/sample-1.ogg" controls="controls">
+      <p>this browser does not support ogg audio format</p></audio
+    ><br />
+    <audio controls="controls">
+      <!-- the browser will display the first format support and ignore the other sources -->
+      <source src="../2_child/water-dripping-ogg-format-70421.mp3" />
+      <source src="../2_child/sample-1.ogg" />
+      <p>this browser does not support our audio format.</p>
+    </audio>
+  </body>
+</html>

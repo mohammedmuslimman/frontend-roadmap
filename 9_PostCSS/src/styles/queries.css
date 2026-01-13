@@ -1,0 +1,18 @@
+@import "customs";
+@media (--small) {
+  :--main-heading {
+    font-size: 40px;
+  }
+}
+
+@media (--medium) {
+  :--main-heading {
+    font-size: 50px;
+  }
+}
+
+@media (--big) {
+  :--main-heading {
+    font-size: 60px;
+  }
+}

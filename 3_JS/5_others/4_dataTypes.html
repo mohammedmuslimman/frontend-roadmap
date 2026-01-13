@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var str = "mohammed";
+      var number = 1.2346;
+      console.log(str.toUpperCase());
+      console.log(number.toFixed(2));
+      var billion = 1_000_000_000;
+      console.log(billion);
+      var billion = 1e9; //1 and 9 zeros = 1 * 1_000_000_000
+      console.log(billion);
+      var decimal = 0.000_000_1;
+      console.log(decimal);
+      var decimal = 1e-7; //.6 zeros and 1 = 1 / 1_000_000_0
+      console.log(decimal);
+      var float = 1_000_000_1e-7; //1.0000001
+      console.log(float);
+      // hex (0xff) binary (0b1111111) octal(0o377);
+      console.log(billion.toString(36)); // from 2 to 36;
+      console.log(Math.round(decimal));
+      console.log(1e500);
+      console.log(0.1 + 0.2);
+      console.log(NaN == NaN); //false
+      console.log(parseInt("100px")); //100
+      console.log(parseFloat("1.5rem")); //1.5
+      console.log(Math.max(10, 30, 20));
+      console.log(Math.pow(2, 2));
+      console.log(`muslim\n`.length); // \n = 1char
+      console.log(str[1]); //m
+      console.log(str.at(-1)); //d
+      console.log(str.indexOf("m"));
+      console.log(str.indexOf("m", 2));
+      console.log(str.indexOf("m", 3));
+      console.log(str.includes("mm"));
+      console.log(str.slice(0, 1)); // if slice(0) -> from 0 to end . allow negative
+      console.log(str.substring(0, 1)); // if substring(0) -> form 0 to end . negative will be zero
+      console.log(str.substr(0, 1)); //if substr(0) -> form 0 to end . negative will be zero
+      console.log(str.codePointAt(0)); // 0 -> m
+      console.log(String.fromCodePoint(109)); // m
+      var t_r_i_m = "m u s l i m ";
+      console.log(t_r_i_m.trim()); // remove the spaces -> muslim
+      console.log(t_r_i_m.repeat(3));
+      var names = ["mohammed", "liGn0t0", { age: 20 }];
+      console.log(names[2].age);
+      var namesCopy = names; // the change on one will be on both;
+      namesCopy.push("ahmed");
+      console.log(names);
+      for (name of names) {
+        console.log(name);
+      }
+      var empty = [];
+      empty[9] = "ten"; // index start with zero so it will 10 in the length and 9 in indexOf()
+      console.log(empty.length);
+      for (e of empty) {
+        console.log(e);
+      }
+      console.log(empty.indexOf("ten"));
+      var matrix = [
+        [1, 2, 3],
+        [4, 5, 6],
+        [7, 8, 9],
+      ];
+      console.log(matrix[1][1]); //5
+      console.log([1, 2, 3] == [1, 2, 3]); //false
+      // column number two in data types not study
+      var obj = {
+        name: "mohammed",
+        otherName: "ahmed",
+      };
+      console.log(Object.keys(obj));
+      console.log(Object.values(obj));
+      console.log(Object.entries(obj));
+      var arr = ["ahmed", "mohamed", "me", "ME"]; //array destructuring
+      var [name, otherName, , ME] = arr; // var name=arr[0]; var otherName=arr[1];
+      console.log(ME);
+      var [one, two, three] = "123"; //var one="123"[0]; var two="123"[1]; var three="123"[2];
+      console.log(three);
+      var user = ["mohammed", 20];
+      var user2 = {};
+      [user2.name, user2.age] = user; // because i declared it up
+      console.log(user2);
+      var list = {
+        name: "mohammed",
+        age: 20,
+        gender: "male",
+        region: "muslim",
+      };
+      for (let [key, value] of Object.entries(list)) {
+        console.log(`${key}:${value},\n`);
+      }
+      var one = "1",
+        two = "2";
+      var [two, one] = [one, two];
+      console.log(one);
+      var list2 = ["mohammed", "ahmed", "liGn0t0", "me", "ME"];
+      var [nameM, nameA, ...namesAll] = list2; // ... this mean take to end so error [...namesAll,ME]
+      console.log(namesAll);
+      var [empty2 = "empty2", empty3] = ["emptyArray"]; // the default is undefined
+      console.log(empty2, empty3); //emptyArray undefined . emptyArray win on empty2
+      var obj2 = {
+        name2: "mohammed",
+        name3: "ahmed",
+        name4: "liGn0t0",
+        name5: "me",
+        name6: "ME",
+      };
+      var {
+        name2: mohammed,
+        name3: ahmed,
+        meToo = "meToo",
+        ...neckNames
+      } = obj2; // should be the keys ;// you can change the names by : // you can add keys by =  but this not add on the obj2 like i create new variable
+      console.log(mohammed, meToo); // error -> name2 it was changed
+      console.log(neckNames);
+      var options = {
+        sizes: {
+          width: 100,
+          height: 200,
+        },
+        items: ["water", "cake"],
+        extra: true,
+      };
+      var {
+        sizes: { width, height },
+        items: [water, cake],
+        extra,
+      } = options;
+      console.log(width, water); // error sizes sizes is not defined and items too
+      var now = new Date();
+      console.log(now);
+      var birthday = new Date("2003/7/3"); // new Date(year,month,(date->number of month),hour,minute,second,milliseconds)
+      console.log(birthday);
+      var objJson = {
+        Js: "javascript",
+        o: "object",
+        N: "notion",
+      };
+      let json = JSON.stringify(objJson);
+      console.log(`${json} typeof json : ${typeof json}`);
+    </script>
+  </body>
+</html>

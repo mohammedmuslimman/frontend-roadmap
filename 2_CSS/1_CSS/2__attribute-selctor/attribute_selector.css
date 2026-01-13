@@ -1,0 +1,22 @@
+[class] {
+  color: #fa43af;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  background-color: #abcddd;
+  text-align: center;
+}
+h2,
+pre {
+  color: #fafafa;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  background-color: #abcddd;
+}
+[class|="header"] {
+  color: #af43fa;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+[class*="gra"] {
+  color: floralwhite;
+  background-color: forestgreen;
+}

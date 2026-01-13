@@ -1,0 +1,85 @@
+:root {
+  --background: #1e1e1e;
+  --one: #ddb231;
+  --two: #f6b690;
+  --three: #4848b6;
+  --inner: #fff;
+}
+
+body {
+  background-color: var(--background);
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  margin-left: 20px;
+}
+
+.one {
+  position: relative;
+  width: 100px;
+  height: 210px;
+  background-color: var(--one);
+  border-radius: 50px;
+}
+
+.two {
+  position: relative;
+  width: 100px;
+  height: 210px;
+  background-color: var(--two);
+  border-radius: 50px;
+}
+
+.three {
+  position: relative;
+  width: 100px;
+  height: 210px;
+  background-color: var(--three);
+  border-radius: 50px;
+}
+
+.inner-one {
+  position: absolute;
+  width: 50px;
+  height: 40px;
+  background-color: var(--inner);
+  top: 70%;
+  left: 25%;
+  border-radius: 70px 70px 20px 20px;
+}
+.inner-two {
+  position: absolute;
+  width: 50px;
+  height: 55px;
+  background-color: var(--inner);
+  top: 36%;
+  left: 25%;
+  border-radius: 50%;
+}
+.inner-three {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: var(--inner);
+  top: 10%;
+  left: 25%;
+  border-radius: 50%;
+}
+
+.inner-three:after {
+  content: "";
+  width: 50px;
+  height: 50px;
+  background-color: var(--three);
+  position: absolute;
+  border-radius: 50%;
+  left: 40%;
+  top: -20%;
+}

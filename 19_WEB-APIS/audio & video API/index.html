@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <video id="myVideo" width="400" controls>
+      <source src="movie.mp4" type="video/mp4" />
+    </video>
+
+    <script>
+              let stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+      let mediaRecorder = new MediaRecorder(stream);
+      mediaRecorder.start();
+
+      mediaRecorder.ondataavailable = function(event) {
+        let videoBlob = event.data;
+        let videoUrl = URL.createObjectURL(videoBlob);
+        let video = document.createElement('video');
+        video.src = videoUrl;
+        video.play();
+      };
+
+            const audioContext = new (window.AudioContext ||
+              window.webkitAudioContext)();
+            const oscillator = audioContext.createOscillator();
+            oscillator.type = "sine";
+            oscillator.frequency.setValueAtTime(440, audioContext.currentTime);
+            oscillator.connect(audioContext.destination);
+            oscillator.start();
+    </script>
+  </body>
+</html>

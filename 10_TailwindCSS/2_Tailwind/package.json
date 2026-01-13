@@ -1,0 +1,24 @@
+{
+  "name": "tailwindcss_postcss",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "postcss src/styles/input.css -o dist/style.css",
+    "watch:css": "postcss src/styles/input.css -o dist/style.css -w"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "cssnano": "^7.0.6",
+    "postcss": "^8.4.47",
+    "postcss-assets": "^6.0.0",
+    "postcss-cli": "^11.0.0",
+    "postcss-import": "^16.1.0",
+    "postcss-nested": "^7.0.0",
+    "postcss-preset-env": "^10.0.8",
+    "postcss-simple-vars": "^7.0.1",
+    "tailwindcss": "^3.4.14"
+  }
+}

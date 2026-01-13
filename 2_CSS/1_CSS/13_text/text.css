@@ -1,0 +1,22 @@
+p {
+  text-align-last: left;
+}
+#decoration {
+  text-decoration: line-through wavy blue;
+  text-align-last: left;
+  text-indent: 20px;
+}
+#over {
+  width: 400px;
+  font-size: 100px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#transform {
+  text-transform: uppercase;
+}
+#shadow {
+  text-shadow: 1px 2px 3px  blue;
+  font-size: x-large;
+}

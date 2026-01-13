@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document Object Model</title>
+  </head>
+  <body style="background-color: #123456; color: #fedcba">
+    <h1>heading One</h1>
+    <button
+      class="show-alert"
+      style="
+        background-color: blue;
+        color: white;
+        border: 3px solid whitesmoke;
+        border-radius: 3%;
+        cursor: pointer;
+        font-size: 1.345rem;
+      "
+    >
+      show alert
+    </button>
+    <ul class="list">
+      <li>One</li>
+      <li>two</li>
+      <li>three</li>
+    </ul>
+    <p id="p-one">paragraph one</p>
+    <p id="p-two">paragraph two</p>
+    <script>
+      const pOne = document.getElementById("p-one");
+      console.log(pOne);
+      console.log(pOne.textContent);
+
+      const hOne = document.querySelector(`h1`);
+      hOne.style.color = `blue`;
+      hOne.style.textAlign = `center`;
+      console.log(hOne);
+
+      const showAlert = document.querySelector(`.show-alert`);
+      showAlert.addEventListener(`click`, () => {
+        alert(`Peace be upon you.`);
+      });
+
+      const list = document.querySelector(`.list`);
+      const listItem = document.querySelector(`.list li`);
+      const listItems = document.querySelectorAll(`.list li`);
+      console.log(list);
+      console.log(list.textContent);
+      console.log(listItem);
+      console.log(listItems);
+      console.log(listItems.textContent);
+      listItems.forEach((lis) => {
+        console.log(lis);
+      });
+
+      let orderedList = document.createElement(`ol`);
+      document.body.appendChild(orderedList);
+      let liOne = document.createElement(`li`);
+      let liTwo = document.createElement(`li`);
+      let liThree = document.createElement(`li`);
+      liOne.textContent = "one";
+      liTwo.textContent = "two";
+      liThree.textContent = "three";
+      orderedList.appendChild(liOne);
+      orderedList.appendChild(liTwo);
+      orderedList.appendChild(liThree);
+    </script>
+  </body>
+</html>

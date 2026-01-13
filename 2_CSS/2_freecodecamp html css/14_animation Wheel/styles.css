@@ -1,0 +1,145 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: skyblue;
+}
+.wheel {
+  border: 5px solid black;
+  border-radius: 50%;
+  height: 55vw;
+  width: 55vw;
+  max-width: 500px;
+  max-height: 500px;
+  animation-name: wheel;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.line {
+  background-color: black;
+  width: 50%;
+  height: 5px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: 0% 0%;
+  animation: line 10s ease-in-out infinite;
+}
+
+.line:nth-of-type(2) {
+  transform: rotate(60deg);
+}
+.line:nth-of-type(3) {
+  transform: rotate(120deg);
+}
+.line:nth-of-type(4) {
+  transform: rotate(180deg);
+}
+.line:nth-of-type(5) {
+  transform: rotate(240deg);
+}
+.line:nth-of-type(6) {
+  transform: rotate(300deg);
+}
+
+.cabin {
+  border-top-right-radius: 5px;
+  border-top-left-radius: 5px;
+  border-bottom-right-radius: 30%;
+  border-bottom-left-radius: 30%;
+  width: 20%;
+  height: 20%;
+  position: absolute;
+  border: 3px solid;
+  transform-origin: 50% 0%;
+  animation: cabins 10s ease-in-out infinite;
+}
+
+.cabin:nth-of-type(1) {
+  right: -8.5%;
+  top: 50%;
+}
+.cabin:nth-of-type(2) {
+  right: 17%;
+  top: 93.5%;
+}
+.cabin:nth-of-type(3) {
+  right: 67%;
+  top: 93.5%;
+}
+.cabin:nth-of-type(4) {
+  left: -8.5%;
+  top: 50%;
+}
+.cabin:nth-of-type(5) {
+  left: 17%;
+  top: 7%;
+}
+.cabin:nth-of-type(6) {
+  right: 17%;
+  top: 7%;
+}
+
+@keyframes wheel {
+  0% {
+    transform: rotate(0deg);
+    border-color: blue;
+  }
+  25% {
+    border-color: white;
+  }
+  50% {
+    border-color: gray;
+  }
+  75% {
+    border-color: orange;
+  }
+  100% {
+    transform: rotate(360deg);
+    border-color: blue;
+  }
+}
+
+@keyframes cabins {
+  0% {
+    transform: rotate(0deg);
+    background-color: white;
+  }
+  25% {
+    background-color: blue;
+  }
+  50% {
+    background-color: orange;
+  }
+  75% {
+    background-color: gray;
+  }
+  100% {
+    transform: rotate(-360deg);
+    background-color: white;
+  }
+}
+
+@keyframes line {
+  0% {
+    background-color: blue;
+  }
+  25% {
+    background-color: white;
+  }
+  50% {
+    background-color: gray;
+  }
+  75% {
+    background-color: orange;
+  }
+  100% {
+    background-color: blue;
+  }
+}

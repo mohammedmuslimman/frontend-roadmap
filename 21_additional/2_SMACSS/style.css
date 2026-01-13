@@ -1,0 +1,35 @@
+.theme-dark {
+  background: #222;
+  color: #eee;
+}
+
+body {
+  font-family: sans-serif;
+  margin: 11px;
+}
+a {
+  text-decoration: none;
+}
+.is-hidden {
+  display: none;
+}
+
+.section-1 {
+  width: 100px;
+  margin: 0 auto;
+}
+.btn-link {
+  background: #fff;
+  border-radius: 3px;
+  padding: 10px 20px;
+  text-align: center;
+  vertical-align: middle;
+
+  transition: ease-out 0.7s;
+}
+.btn-link:hover {
+  background-color: blue;
+  color: #fff;
+  border-radius: 7px;
+}
+

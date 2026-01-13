@@ -1,0 +1,46 @@
+body {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+small {
+  font-style: italic;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  width: 100%;
+  display: block;
+  align-self: center;
+}
+
+.switch {
+  align-self: flex-end;
+  margin: 1rem;
+}
+
+.inner-switch {
+  display: inline-block;
+  cursor: pointer;
+  border: 1px solid #555;
+  border-radius: 1.3rem;
+  width: 3rem;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.dark,
+.dark * {
+  background-color: #222;
+  color: #e6e6e6;
+  border-color: #e6e6e6;
+}

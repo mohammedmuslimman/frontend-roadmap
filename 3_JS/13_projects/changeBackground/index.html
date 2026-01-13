@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RGB-Color-Slider</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="RGB-Slider-Box">
+      <p>
+        <input
+          id="RGB_Red"
+          type="range"
+          min="0"
+          max="255"
+          value="210"
+          class="slider"
+        />
+        <br />
+        <input
+          id="RGB_Green"
+          type="range"
+          min="0"
+          max="255"
+          value="245"
+          class="slider"
+        />
+        <br />
+        <input
+          id="RGB_Blue"
+          type="range"
+          min="0"
+          max="255"
+          value="214"
+          class="slider"
+        />
+        <br />
+        <span class="difference">R</span>
+        <input
+          id="RGB_Red_Text"
+          type="text"
+          value="210"
+          class="RGB-n-input difference"
+        />
+        <span class="difference">G</span>
+        <input
+          id="RGB_Green_Text"
+          type="text"
+          value="245"
+          class="RGB-n-input difference"
+        />
+        <span class="difference">B</span>
+        <input
+          id="RGB_Blue_Text"
+          type="text"
+          value="214"
+          class="RGB-n-input difference"
+        />
+        <span class="difference">Hex</span>
+        <input
+          id="RGB_Hex_Text"
+          type="text"
+          value="#D2F5D6"
+          class="RGB-n-input RGB-hex-input difference"
+        />
+      </p>
+    </section>
+    <script src="main.js"></script>
+  </body>
+</html>

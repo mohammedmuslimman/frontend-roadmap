@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+pre {
+  background-color: goldenrod;
+  color: lightgoldenrodyellow;
+  border: 3.5px solid gold;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: x-large;
+  padding: 5px;
+  margin: 100px;
+  margin-top: 700px;
+}
+/* padding : space inside border 
+margin  : space the outside border (the border) */
+
+a:link,
+a:visited {
+  color: black;
+}
+a:active,
+a:hover {
+  color: blue;
+}
+body {
+  background-image: url("https://tse2.mm.bing.net/th?id=OIP.o-eOtCuV91tPfx4Z4bkXVwHaE7&pid=Api&P=0");
+  background-repeat: no-repeat;
+  background-size: 100% 100%; /* width height*/
+  background-attachment: fixed;
+}
+table,
+th,
+td {
+  border: 1px solid gray;
+  border-radius: 10px;
+  background-color: aqua;
+} /* border-style:dotted or dashed or solid double groove ridge inset outset none hidden */
+th {
+  text-align: center;
+}
+table {
+  border-spacing: 5px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: brown;
+}
+li {
+  float: left;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  text-decoration: none;
+}
+li:hover {
+  background-color: #111111;
+}
+ol {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: burlywood;
+}
+
+.c {
+  text-align: center;
+  font-size: 40px;
+  background-color: aquamarine;
+  color: antiquewhite;
+}
+span.in_c {
+  color: black;
+  font-size: 20;
+}
+.name {
+  background-color: pink;
+  color: green;
+}
+.main {
+  text-align: center;
+}
+#n {
+  color: gray;
+  background-color: gainsboro;
+  text-align: center;
+}
+iframe {
+  border: 2px solid gold;
+}
+h1 {
+  font-size: 100vw;
+}
+textarea {
+  width: 100px;
+  height: 80px;
+}

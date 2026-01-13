@@ -1,0 +1,113 @@
+body {
+  background: #d6cbcb;
+}
+
+h1 {
+  width: 100%;
+  color: #555;
+  font: bold 12px "helvetica neue", helvetica, Arial, sans-serif;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  text-align: center;
+}
+
+#bars {
+  width: 40px;
+  height: 30px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin: -30px 0 0 -20px;
+}
+.bar {
+  border-radius: 30px 30px 0px 0px;
+  background: #666;
+  width: 3px;
+  height: 3px;
+  position: absolute;
+  bottom: 1px;
+  animation: sound 0s linear -0.8s infinite alternate;
+}
+
+@keyframes sound {
+  0% {
+    opacity: 0.1;
+  }
+  10% {
+    opacity: 0.2;
+    height: 6px;
+  }
+  20% {
+    opacity: 0.3;
+    height: 9px;
+  }
+  30% {
+    opacity: 0.4;
+    height: 12px;
+  }
+  40% {
+    opacity: 0.5;
+    height: 15px;
+  }
+  50% {
+    opacity: 0.6;
+    height: 18px;
+  }
+  60% {
+    opacity: 0.7;
+    height: 21px;
+  }
+  70% {
+    opacity: 0.8;
+    height: 24px;
+  }
+  80% {
+    opacity: 0.9;
+    height: 27px;
+  }
+  100% {
+    opacity: 1;
+    height: 30px;
+  }
+}
+.bar:nth-child(1) {
+  left: 5px;
+  animation-duration: 500ms;
+}
+.bar:nth-child(2) {
+  left: 9px;
+  animation-duration: 510ms;
+}
+.bar:nth-child(3) {
+  left: 13px;
+  animation-duration: 520ms;
+}
+.bar:nth-child(4) {
+  left: 17px;
+  animation-duration: 530ms;
+}
+.bar:nth-child(5) {
+  left: 21px;
+  animation-duration: 540ms;
+}
+.bar:nth-child(6) {
+  left: 25px;
+  animation-duration: 550ms;
+}
+.bar:nth-child(7) {
+  left: 29px;
+  animation-duration: 560ms;
+}
+.bar:nth-child(8) {
+  left: 33px;
+  animation-duration: 570ms;
+}
+.bar:nth-child(9) {
+  left: 37px;
+  animation-duration: 580ms;
+}
+.bar:nth-child(10) {
+  left: 41px;
+  animation-duration: 590ms;
+}

@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #f2f286;
+}
+
+.triangle-one {
+  position: absolute;
+  border: 130px solid #ff6d00;
+  border-left: 130px solid transparent;
+  border-bottom: 130px solid transparent;
+  border-right: 130px solid transparent;
+  top: 100px;
+  left: 70px;
+}
+
+.reversed-one {
+  position: absolute;
+  border: 130px solid #ff6d00;
+  border-left: 130px solid transparent;
+  border-top: 130px solid transparent;
+  border-right: 130px solid transparent;
+  left: 280px;
+  top: -29px;
+}
+
+.triangle-two {
+  position: absolute;
+  position: absolute;
+  border: 130px solid #fd4602;
+  border-left: 130px solid transparent;
+  border-bottom: 130px solid transparent;
+  border-right: 130px solid transparent;
+  top: 100px;
+  left: 100px;
+  z-index: -1;
+}
+
+.reversed-two {
+  position: absolute;
+  border: 130px solid #fd4602;
+  border-left: 130px solid transparent;
+  border-top: 130px solid transparent;
+  border-right: 130px solid transparent;
+  left: 250px;
+  top: -29px;
+  z-index: 1;
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Function</title>
+  </head>
+  <body>
+    <script>
+      function pow(x, n) {
+        let result = 1;
+        for (let i = 1; i <= n; i++) {
+          result *= x;
+        }
+        return `${x}**${n} = ${result}`;
+      }
+      console.log(pow(2, 5));
+
+      function getPow(x, n) {
+        if (n == 0) {
+          return 1;// last  loop
+        } else {
+          return x * getPow(x, n - 1); // loop  . recursion = 2 * 2 * 2 * 2 * 2 * 1= 32
+        }
+      }
+      console.log(`2**5 = ${getPow(2, 5)}`);
+      //------------------------------------------------------------------------------------------------
+      function sumNto0(num) {
+        if (num == 0) {
+          return 0;
+        } else {
+          return num + sumNto0(num - 1);
+        }
+      }
+      console.log(`sum all numbers form 100 to zero = ${sumNto0(100)}`);
+      //------------------------------------------------------------------------------------------------
+      function noError(x, y) {
+        return x * y;
+      }
+      console.log(noError(2, 16, 5)); // 32
+      //------------------------------------------------------------------------------------------------
+      function reset(x, y, ...z) {
+        let multi = 1;
+        for (let element of z) {
+          multi *= element;
+        }
+        return x * y * multi;
+      }
+      console.log(reset(2, 2, 2, 2, 2)); // 2**5 = 32
+      //------------------------------------------------------------------------------------------------
+      function argument() {
+        return arguments;
+      }
+      console.log(argument("mohammed", "20", "muslim"));
+      //------------------------------------------------------------------------------------------------
+      var arr = [1, 2, 3, 10, 4, 5, 6];
+      var arr2 = [11, 12, 20, 18, 15];
+      console.log(Math.max(arr, arr2)); // NaN
+      console.log(Math.max(...arr, ...arr2)); // 20 ,   ... -> the elements in array 
+      var str = "muslim";
+      console.log(...str);
+      var arrStr = Array.from(str);
+      console.log(arrStr);
+      var arrStr1 = [...arrStr];
+      console.log(arrStr1);
+      var obj = {
+        0: "m",
+        1: "u",
+        2: "s",
+        3: "l",
+        4: "i",
+        5: "m",
+      };
+      var objStr = { ...obj };
+      console.log(objStr);
+      //------------------------------------------------------------------------------------------------
+      {
+        let message = "Peace be upon you."; // local in block
+        console.log(message);
+      }
+      {
+        let message = "i am muslim"; // local in block not error
+        console.log(message);
+      }
+      //--------------------------------------------------------------------------
+      function saySalam() {
+        return "Peace be upon you.";
+      }
+      console.log(saySalam.name); // name of function 
+      //--------------------------------------------------------------------------
+      function welcomeUsers(muslim) {
+        alert(`Al Salam Alykom ${muslim} `);
+      }
+      setTimeout(welcomeUsers, 1000, "mohammed"); // function , delay , argument . welcomeUsers() -> error
+      setInterval(welcomeUsers, 3000, "muslim");
+      //-----------------------------------------------------------------------------
+      //-----------------------------------------------------------------------------
+    </script>
+  </body>
+</html>

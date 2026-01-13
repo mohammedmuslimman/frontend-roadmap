@@ -1,0 +1,96 @@
+body {
+  background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+  font-family: sans-serif;
+}
+
+.menu {
+  max-width: 77%;
+  color: rgba(300, 200, 140, 0.9);
+  background-color: rgba(230, 140, 49, 0.834);
+  /* margin-left: auto;
+  margin-right: auto; */
+  margin-inline: auto;
+  padding: 22px;
+  border-radius: 11px;
+}
+
+.est {
+  font-style: italic;
+  color: burlywood;
+  font-weight: 700;
+}
+h1,
+h2,
+p {
+  text-align: center;
+}
+h1,
+h2 {
+  font-family: Impact, serif;
+  color: burlywood;
+}
+h1 {
+  font-size: 40px;
+  margin-top: 0;
+  margin-bottom: 17px;
+}
+h2 {
+  font-size: 30px;
+}
+
+hr {
+  height: 2px;
+  background-color: burlywood;
+  border-color: burlywood;
+}
+.bottom-line {
+  margin-top: 25px;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: -22px;
+  border-radius: 7.7px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  /* margin-top: 7.7px;
+  margin-bottom: 7.7px; */
+  margin-block: 7.7px;
+  font-size: 22px;
+}
+.flavor,
+.dessert {
+  text-align: left;
+  width: 75%;
+}
+.price {
+  text-align: right;
+  width: 25%;
+}
+
+/* FOOTER */
+
+footer {
+  font-size: 17px;
+}
+a:link {
+  color: white;
+}
+a:visited {
+  color: black;
+}
+a:hover {
+  color: burlywood;
+}
+a:active {
+  color: rgba(230, 140, 49, 0.834);
+}
+
+.address {
+  margin-bottom: 3px;
+}

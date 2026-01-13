@@ -1,0 +1,1 @@
+> return to make aSideBar hidden or not by click on aside in navBar.

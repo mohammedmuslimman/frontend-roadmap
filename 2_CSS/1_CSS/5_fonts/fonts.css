@@ -1,0 +1,15 @@
+h1 {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  font-style: italic;
+  font-weight: 900;
+  font-variant: small-caps;
+  font-size: 40px;
+  color: #fff000;
+  text-align: center;
+}
+h2 {
+  font: normal small-caps 900 40px "Lucida Sans Unicode";
+  color: #000fff;
+  text-align: center;
+}

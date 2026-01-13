@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body id="body">
+    <h1 id="salam">peace</h1>
+    <script>
+      const salam = document.getElementById(`salam`);
+      salam.innerHTML = `<b>peace</b>  be upon <strong> you. </strong>`;
+      console.log(salam.innerHTML);
+      const body = document.getElementById(`body`);
+      console.log(body.innerHTML);
+
+      const empty = document.getElementById("null");
+      console.log(empty); //null  empty.innerHtml -> error can not properties of null
+    </script>
+
+    <script>
+      const tagName = document.getElementsByTagName(`h1`);
+      console.log(tagName[0]);
+    </script>
+
+    <p class="p1" style="color: blue">i am muslim</p>
+    <script>
+      const p1 = document.getElementsByClassName(`p1`);
+      console.log(p1[0]);
+    </script>
+
+    <p class="p1">my region is islam</p>
+    <script>
+      const queryAll = document.querySelectorAll(`p.p1`);
+      console.log(queryAll);
+      console.log(queryAll[0], queryAll[1], queryAll[3]);
+
+      const query = document.querySelector(`p.p1`); // first selector
+      query.style.color = `blue`;
+      query.style.cursor = `pointer`;
+      query.onclick = () => {
+        alert("my name is mohammed");
+      };
+      console.log(query[0]);
+      console.log(query);
+    </script>
+
+    <img id="image" src="" alt="old value" /> <br>
+    <script>
+      const image = document.getElementById(`image`);
+      image.alt = `new value`; // change attribute value
+    </script>
+    <script>
+      document.write(Date());
+    </script>
+
+    <form name="form" action="#" onsubmit="return validateForm()">
+      <input type="text" name="fName" id="f-name" placeholder="Name" />
+      <input type="password" name="pass" placeholder="Pass" required />
+      <input type="submit" />
+    </form>
+    <script>
+      function validateForm() {
+        const form = document.forms[`form`][`fName`].value;
+        if (form == ``) {
+          alert("name shouldn`t empty");
+          return false;
+        }
+      }
+    </script>
+
+    <p onclick="this.innerHTML=`thanks`" style="cursor: pointer">Click here</p>
+    <p onclick="changeText(this)" style="cursor: pointer">click here</p>
+    <script>
+      function changeText(id) {
+        id.innerHTML = `Thanks`;
+      }
+    </script>
+
+    <button onclick="displayDate()">display date</button>
+    <button id="alert">alert date <small>(and button remove)</small></button>
+    <p id="display-date"></p>
+    <script>
+      const display = document.getElementById(`display-date`);
+      function displayDate() {
+        display.innerHTML = Date();
+      }
+      const alertDate = document.getElementById(`alert`);
+      alertDate.addEventListener(`click`, () => {
+        document.getElementById(`alert`).remove();
+        alert(Date());
+      });
+    </script>
+
+    <p id="node">Peace be upon you.</p>
+    <script>
+      const node1 = document.getElementById(`node`).firstChild.nodeValue;
+      console.log(node1);
+      console.log(document.getElementById(`node`).childNodes[0].nodeValue); // childNodes[0] -> firstChild
+      console.log(document.getElementById(`node`).innerHTML);
+    </script>
+    <hr />
+    <p id="all"></p>
+    <script>
+      document.getElementById(`all`).innerHTML = document.body.innerHTML; //body -> documentElement
+    </script>
+
+    <p id="node-name"></p>
+    <script>
+      document.getElementById(`node-name`).innerHTML =
+        document.getElementById(`all`).nodeName;
+    </script>
+
+    <p id="node-value"><strong>muslims</strong> <b>strong</b></p>
+    <script>
+      console.log(
+        document.getElementById(`node-value`).childNodes[0].firstChild.nodeValue
+      );
+    </script>
+
+    <p id="node-type">wait and <strong>straight</strong></p>
+    <script>
+      console.log(document.getElementById(`node-type`).nodeType);
+    </script>
+
+    <ul id="ul-node">
+      <li id="li-remove">negative one</li>
+      <li id="li-one">one</li>
+      <li>two</li>
+    </ul>
+    <script>
+      const threeLi = document.createElement(`li`);
+      const liNode = document.createTextNode(`three`);
+      threeLi.appendChild(liNode);
+      document.getElementById(`ul-node`).appendChild(threeLi);
+      const zeroLi = document.createElement(`li`);
+      const zeroNode = document.createTextNode(`zero`);
+      zeroLi.appendChild(zeroNode);
+      document
+        .getElementById(`ul-node`)
+        .insertBefore(zeroLi, document.getElementById(`li-one`));
+
+      const removedChild = document.getElementById(`li-remove`);
+      document.getElementById(`ul-node`).removeChild(removedChild);
+
+      const createNewOne = document.createElement(`li`);
+      const createTextOne = document.createTextNode(`One => 1`);
+      createNewOne.appendChild(createTextOne);
+      document
+        .getElementById(`ul-node`)
+        .replaceChild(createNewOne, document.getElementById(`li-one`));
+    </script>
+    <button id="color-all">color All</button>
+    <script>
+      const colorAll = document.getElementById(`color-all`);
+      colorAll.addEventListener(`click`, () => {
+        const allP = document.getElementsByTagName(`p`);
+        for (let p = 1; p < allP.length; p++) {
+          if (p == 7) {
+            continue;
+          }
+          allP[p].style.color = `blueviolet`;
+        }
+      });
+    </script>
+
+    <pre>
+
+
+
+
+
+        PE   A   SE 
+    </pre>
+    <pre>
+        U    PO  N
+
+
+        Y     O  U 
+    </pre>
+    <pre>
+
+      TH     O   SE 
+      W      H    O 
+      FO     LL   OW
+      GUI   DAN   CE
+
+
+
+
+    </pre>
+    <script>
+      const allSelector = document.querySelectorAll(`pre`);
+      console.log(allSelector);
+      allSelector[0].style.background = "red";
+      allSelector[0].style.color = "gold";
+      allSelector[1].style.background = "white";
+      allSelector[1].style.color = "gold";
+      allSelector[2].style.background = "black";
+      allSelector[2].style.color = "gold";
+    </script>
+  </body>
+</html>

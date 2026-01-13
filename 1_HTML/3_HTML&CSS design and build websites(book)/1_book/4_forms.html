@@ -1,0 +1,165 @@
+<html>
+  <head>
+    <title>forms</title>
+  </head>
+  <body>
+    <form>
+      <fieldset>
+        <legend>
+          details:
+        </legend>
+        <label
+          >Name:
+          <input type="text" name="name" size="30" maxlength="100" /> </label
+        ><br /><br />
+        <label>
+          Email:
+          <input type="email" name="email" size="30" maxlength="100" /> </label
+        ><br />
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>
+          review:
+        </legend>
+        <p>
+          <label for="lista">how did you hear about us</label>
+          <select name="review" id="lista">
+            <option value="google">Google</option>
+            <option value="friend">Friend</option>
+            <option value="advert">Advert</option>
+            <option value="other">Other</option>
+          </select>
+        </p>
+        <p>
+          would you visit again? <br />
+          <label> <input type="radio" name="rating" value="yes" /> Yes </label>
+          <label> <input type="radio" name="rating" value="No" /> No</label>
+          <label><input type="radio" name="rating" value="maybe" />Maybe</label>
+        </p>
+        <p>
+          <label for="comments"> comments&downarrow; </label><br />
+          <textarea rows="4" cols="40" id="comments"></textarea>
+        </p>
+        <label>
+          <input type="checkbox" name="subscribe" checked="checked" /> sign me
+          up for email updates</label
+        ><br />
+        <input type="submit" value="submit" />
+      </fieldset>
+    </form>
+    <hr />
+    <form method="post">
+      <label>
+        <p>
+          username:
+          <input
+            type="text"
+            name="username"
+            size="15"
+            maxlength="30"
+            required="required"
+          />
+        </p>
+      </label>
+      <p>
+        <label for="pass">password:</label>
+        <input
+          id="pass"
+          type="password"
+          name="password"
+          size="15"
+          maxlength="30"
+          required="required"
+        />
+      </p>
+      <p>what did you think about islam &downarrow;</p>
+      <textarea name="i_think" cols="20" rows="7"> I think  </textarea>
+      <p>
+        select your favorite lang:
+        <label
+          ><input type="radio" name="lang" value="python" checked="checked" />
+          python
+        </label>
+        <label
+          ><input type="radio" name="lang" value="javascript" />
+          javascript</label
+        >
+        <label><input type="radio" name="lang" value="php" /> php</label>
+      </p>
+      <p>
+        select your favorite sports:
+        <label
+          ><input type="checkbox" name="sports" value="boxing" /> boxing
+        </label>
+        <label for=""
+          ><input type="checkbox" name="sports" value="kickboxing" />
+          kickboxing</label
+        >
+        <label
+          ><input type="checkbox" name="sports" value="mui thi" /> mui
+          thi</label
+        >
+        <label
+          ><input
+            type="checkbox"
+            name="sports"
+            value="football"
+            checked="checked"
+          />
+          football</label
+        >
+      </p>
+      <p>
+        whats your device <small>(multi choice<kbd> hold ctrl</kbd>)</small>?
+        <br />
+        <select name="devices" size="2" multiple="multiple">
+          <option value="ipad">ipad</option>
+          <option value="tablet">tablet</option>
+          <option value="desktop">desktop</option>
+          <option value="laptop" selected="selected">laptop</option>
+        </select>
+      </p>
+      <label>
+        <p>
+          upload file :
+          <input type="file" name="file" />
+        </p>
+      </label>
+      <p>
+        <label> date <input type="date" name="date" /></label>
+      </p>
+      <p>
+        <label> email <input type="email" name="email" /></label>
+      </p>
+      <p>
+        <label> URL <input type="url" name="URL" /></label>
+      </p>
+      <p><input type="search" name="search" placeholder="search here" /></p>
+      <br />
+      <fieldset>
+        <legend>submit</legend>
+        <button>
+          <img src="../2_child/send.gif" alt="send" width="40" height="25" />
+          ارسال</button
+        ><br />
+        <input type="hidden" name="programmer" value="mohamed" /> <br />
+        <input type="image" src="../2_child/send.gif" width="40" height="20" />
+        <br />
+        <br />
+        <input type="submit" value="send" /> <br />
+      </fieldset>
+    </form>
+    <meter min="0" max="100" low="25" high="75" value="50" optimum="50"></meter>
+    <input type="text" list="datalist" name="datalistChoice" />
+    <datalist id="datalist">
+      <optgroup>
+        Numbers
+        <option value="one">one</option>
+        <option value="two">two</option>
+        <option value="three">three</option>
+      </optgroup>
+    </datalist>
+    <progress max="100" value="50"></progress>
+  </body>
+</html>

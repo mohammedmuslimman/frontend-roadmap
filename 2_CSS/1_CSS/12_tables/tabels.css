@@ -1,0 +1,18 @@
+table,
+th,
+td {
+  border: 3px solid goldenrod;
+  border-collapse: separate;
+  border-spacing: 10px;
+  caption-side: top;
+  empty-cells: show;
+  table-layout: fixed;
+  width: 100%;
+  text-align: center;
+}
+table tr:hover {
+  background-color: gold;
+}
+table tr:nth-child(odd) {
+  background-color: gold;
+}

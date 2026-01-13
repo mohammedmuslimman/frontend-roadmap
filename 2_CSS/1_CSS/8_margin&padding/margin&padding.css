@@ -1,0 +1,11 @@
+h1 {
+  border: 5px solid rgb(43, 52, 57);
+  margin: 1cm;
+  padding: 1cm;
+}
+h2 {
+  border: 5px solid hsl(57, 57%, 57%);
+  margin: 1cm 2cm 3cm 4cm; /* top right bottom left */
+  padding: 1cm 2cm 3cm; /* top right&left bottom */
+  padding-left: 4cm;
+}

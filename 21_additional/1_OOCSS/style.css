@@ -1,0 +1,63 @@
+:root {
+  --primary-color: #3498db;
+  --secondary-color: #2ecc71;
+}
+
+/* Structure Class */
+.card {
+  width: 300px;
+  padding: 20px;
+
+  transition: ease-in-out 0.3s;
+}
+/* Skin Class */
+.blue-bg {
+  background: var(--primary-color);
+  border: 2px solid darkblue;
+}
+.green-bg {
+  background: var(--secondary-color);
+  border: 2px solid darkgreen;
+}
+
+/* Structure */
+.list {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+
+  transition: ease-in-out 0.3s;
+}
+/* Skin */
+.list-dark {
+  background: #333;
+  color: white;
+}
+.blury {
+  filter: blur(3px);
+}
+.more-gray {
+  filter: grayscale(10%);
+}
+
+/* Base Button */
+.btn {
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-size: 16px;
+
+  transition: ease-in-out 0.3s;
+}
+/* Modifier Classes */
+.btn-primary {
+  background: #3498db;
+  color: white;
+}
+.btn-large {
+  padding: 15px 30px;
+  font-size: 18px;
+}
+.btn:hover {
+  background: var(--secondary-color);
+  cursor: pointer;
+}

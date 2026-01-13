@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  text-align: center;
+  background: #000;
+  color: #fa5252b1;
+}
+
+.btn {
+  color: #d27272;
+}
+
+h1 {
+  font-size: 5rem;
+}
+
+.value {
+  font-size: 3rem;
+}

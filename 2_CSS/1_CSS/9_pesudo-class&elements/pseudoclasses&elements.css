@@ -1,0 +1,57 @@
+h1:hover {
+  color: cadetblue;
+  font-size: x-large;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  text-shadow: 10px;
+  background: #ace135;
+  cursor: none;
+}
+h1:active {
+  color: cornflowerblue;
+  font-size: 30px;
+  font-family: serif;
+  text-shadow: 1px;
+  background: #aca222;
+}
+input:focus {
+  color: orangered;
+  background: black;
+}
+a:visited {
+  color: burlywood;
+  background: brown;
+}
+p:not(.paragraph) {
+  color: crimson;
+  background: black;
+}
+p.f::first-line {
+  color: mediumseagreen;
+  background: green;
+  font-family: Arial, Helvetica, sans-serif;
+}
+p.f::first-letter {
+  color: mediumspringgreen;
+  font-size: 40px;
+  background: greenyellow;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h2::before {
+  content: "I am";
+  color: forestgreen;
+}
+h2::after {
+  content: " muslims";
+  color: forestgreen;
+}
+ul li::marker {
+  color: cornflowerblue;
+  list-style-type: square;
+}
+body {
+  background: yellow;
+}
+::selection {
+  color: black;
+  background: crimson;
+}

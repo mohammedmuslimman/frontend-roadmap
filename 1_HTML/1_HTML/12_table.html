@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tables html</title>
+    <style>
+      table {
+        width: 120px;
+        height: 30px;
+        border: spacing 3px;
+        color: rgba(156, 173, 43, 0.99);
+      }
+      table,
+      th,
+      td {
+        border: 1px solid gold;
+      }
+      th,
+      td {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <caption>
+        islam books
+      </caption>
+      <tr>
+        <th>book name</th>
+        <th>author name</th>
+        <th>genre</th>
+      </tr>
+      <tr>
+        <td colspan="2">mohamed</td>
+        <td>islam book</td>
+      </tr>
+      <tr>
+        <td>muslim book</td>
+        <td>mohamed</td>
+        <td rowspan="2">islam</td>
+      </tr>
+      <tr>
+        <td>islam and muslim</td>
+        <td>mohamed</td>
+      </tr>
+    </table>
+    <br />
+    <table>
+      <tr>
+        <td>hello</td>
+        <td>
+          <table>
+            <tr>
+              <td>man</td>
+            </tr>
+            <tr>
+              <td>world</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <br />
+    <table>
+      <thead>
+        <tr>
+          <td>name</td>
+          <td>gender</td>
+          <td>age</td>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>mohamed</td>
+          <td>male</td>
+          <td>20</td>
+        </tr>
+        <tr>
+          <td>mahmoud</td>
+          <td>male</td>
+          <td>?</td>
+        </tr>
+        <tr>
+          <td>?</td>
+          <td>female</td>
+          <td>?</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3">we are family</td>
+        </tr>
+      </tfoot>
+    </table>
+  </body>
+</html>

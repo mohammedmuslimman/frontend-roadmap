@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f6d6b4;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  position: absolute;
+  width: 100px;
+  height: 50px;
+  border: 20px solid #d86f45;
+  border-radius: 0 0 80px 80px;
+  border-top: none;
+}
+
+.left {
+  transform: translate(-120px);
+}
+
+.middle {
+  transform: rotate(180deg) translate(0, 66px);
+}
+
+.right {
+  transform: translate(120px);
+}
+
+.left:before {
+  position: absolute;
+  content: "";
+  border: 10px solid #d86f45;
+  border-radius: 50%;
+  transform: translate(-20px, -7px);
+}
+.right:after {
+  position: absolute;
+  content: "";
+  border: 10px solid #d86f45;
+  border-radius: 50%;
+  transform: translate(100px, -7px);
+}

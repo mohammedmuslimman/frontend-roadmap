@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #623060;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.low {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  background-color: #f7ec7d;
+}
+
+.high {
+  position: relative;
+  width: 150px;
+  height: 300px;
+  background-color: #f7ec7d;
+}
+
+.circle-low {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background-color: #e38f66;
+  box-shadow: inset 0 0 0 30px #aa445f;
+  border-radius: 50%;
+  top: -80px;
+}
+.circle-high {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background-color: #aa445f;
+  box-shadow: inset 0 0 0 30px #e38f66;
+  border-radius: 50%;
+  top: -80px;
+}
+
+/* .inner-one {
+    position: absolute;
+    width:100px;
+    height: 100px;
+    background-color: #e38f66;
+    border-radius: 50%;
+    top:16%;
+    left: 17%;
+}
+
+.inner-two {
+    position: absolute;
+    width:100px;
+    height: 100px;
+    background-color: #aa445f;
+    border-radius: 50%;
+    top:16%;
+    left:17%;
+} */

@@ -1,0 +1,12 @@
+div p {
+  color: green;
+  background: gold;
+}
+
+/* div p -> all p in div */
+
+/* div > p -> all p in div but not nested in any element */
+
+/* div ~ p -> all p after div  */
+
+/* div + p -> first p directly after div  */

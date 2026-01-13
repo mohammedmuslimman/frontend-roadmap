@@ -1,0 +1,17 @@
+a:link {
+  color: maroon;
+  font-family: serif;
+  background-color: #ffffff;
+}
+a:visited {
+  color: red;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #000000;
+  text-decoration: none;
+}
+a:hover {
+  color: hsl(10, 50%, 50%);
+}
+a:active {
+  color: red;
+}

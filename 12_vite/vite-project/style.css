@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #ff00ff;
+}
+
+#my-heading {
+  position: absolute;
+  top: 0px;
+  width: 100vw;
+  height: fit-content;
+  text-align: center;
+  background-color: blue;
+  color: white;
+  font-family: monospace, serif;
+  font-size: 2em;
+}
+
+#my-heading:hover {
+  cursor: pointer;
+  background-color: #00ff00;
+  span {
+    position: relative;
+    color: #0000ff;
+    background-color: transparent;
+    box-shadow: 0px 0px 50px 5px #ff00ff;
+  }
+}
+
+input::placeholder {
+  color: blue;
+  letter-spacing: 10px;
+}

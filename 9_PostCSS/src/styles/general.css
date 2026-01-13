@@ -1,0 +1,20 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* background-color: $body-background;  */
+  background-image: resolve("image.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}

@@ -1,0 +1,67 @@
+:root {
+  --color1: #09042a;
+  --color2: #e78481;
+  --color3: #f5bb9c;
+}
+
+body {
+  background-color: var(--color1);
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+}
+
+.top {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border: 15px solid var(--color1);
+  background-color: var(--color3);
+  border-radius: 50%;
+  top: 240px;
+  left: 260px;
+  z-index: 3;
+}
+
+.right {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border: 10px solid var(--color2);
+  border-radius: 50%;
+  top: 300px;
+  left: 330px;
+}
+
+.bottom {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border: 15px solid var(--color1);
+  background-color: var(--color3);
+  border-radius: 50%;
+  top: 350px;
+  left: 260px;
+  z-index: 3;
+}
+
+.left {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border: 10px solid var(--color2);
+  border-radius: 50%;
+  top: 300px;
+  left: 200px;
+}
+
+.middle {
+  position: absolute;
+  width: 70px;
+  height: 60px;
+  background-color: var(--color2);
+  top: 315px;
+  left: 270px;
+}

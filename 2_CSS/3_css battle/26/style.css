@@ -1,0 +1,19 @@
+body {
+  background-color: #49c858;
+  box-sizing: border-box;
+}
+.top {
+  border: 50px solid transparent;
+  border-bottom: 100px solid #2f5a76;
+  position: absolute;
+  top: 10px;
+  left: 140px;
+}
+.bottom {
+  border: 50px solid transparent;
+  border-bottom: 100px solid #2f5a76;
+  position: absolute;
+  left: 140px;
+  top: 120px;
+  transform: rotate(180deg);
+}

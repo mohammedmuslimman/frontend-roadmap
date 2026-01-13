@@ -1,0 +1,64 @@
+<!-- ! -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emmet</title>
+    <!-- link -->
+    <link rel="stylesheet" href="" />
+    <link rel="stylesheet" href="Emmet.css" />
+  </head>
+  <body>
+    <!-- . -->
+    <div class=""></div>
+    <!-- ul.list>li.item$*5{item-$$@10} -->
+    <ul class="list">
+      <li class="item1">item-10</li>
+      <li class="item2">item-11</li>
+      <li class="item3">item-12</li>
+      <li class="item4">item-13</li>
+      <li class="item5">item-14</li>
+    </ul>
+    <!-- ul.list>li.item$*5{item$$@-10} -->
+    <ul class="list">
+      <li class="item1">item14</li>
+      <li class="item2">item13</li>
+      <li class="item3">item12</li>
+      <li class="item4">item11</li>
+      <li class="item5">item10</li>
+    </ul>
+    <!-- form>input[type=text][name=userName]+input[type=password][name=pass]+input[type=submit] -->
+    <form action="">
+      <input type="text" name="userName" />
+      <input type="password" name="pass" />
+      <input type="submit" />
+    </form>
+    <!--(header>h1+nav)+(main>section*3>article)^footer>p>strong -->
+    <header>
+      <h1></h1>
+      <nav></nav>
+    </header>
+    <main>
+      <section>
+        <article></article>
+      </section>
+      <section>
+        <article></article>
+      </section>
+      <section>
+        <article></article>
+      </section>
+    </main>
+    <footer>
+      <p><strong></strong></p>
+    </footer>
+    <!-- lorem10 -->
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, qui.
+
+    <!-- script:src -->
+    <script src=""></script>
+    <!-- script[src=main.js] -->
+    <script src="main.js"></script>
+  </body>
+</html>

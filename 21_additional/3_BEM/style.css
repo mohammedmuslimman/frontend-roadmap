@@ -1,0 +1,26 @@
+.card {
+  padding: 1rem;
+  border: 1px solid #ccc;
+}
+.card--featured {
+  border-color: gold;
+}
+.card__title {
+  font-size: 1.5rem;
+}
+.card__description {
+  color: #666;
+}
+
+.menu {
+  background: white;
+}
+.menu--dark {
+  background: #333;
+}
+.menu__item {
+  color: blue;
+}
+.menu__item--active {
+  font-weight: bold;
+}

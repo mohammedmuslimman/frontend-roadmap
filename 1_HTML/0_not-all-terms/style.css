@@ -1,0 +1,160 @@
+.class {
+  aspect-ratio: ;
+  background: ;
+  block-size: ;
+  border: ;
+  border-block: ;
+  border-collapse: ;
+  border-image: ;
+  border-inline: ;
+  border-radius: ;
+  border-spacing: ;
+  bottom: ;
+  caption-side: ;
+  caret-color: ;
+  clear: ;
+  color: ;
+}
+#id {
+}
+* {
+}
+p {
+}
+p.class {
+}
+p,
+pre {
+}
+p pre {
+}
+p > pre {
+}
+p ~ pre {
+}
+p + pre {
+}
+[attribute]
+  [attribute="value"]
+  [attribute^="value"]
+  [attribute$="value"]
+  [attribute*="value"]
+  [attribute|="value"]
+  [attribute~="value"]
+  a:active {
+}
+p::after {
+}
+p::before {
+}
+input:checked {
+}
+input:default {
+}
+input:disabled {
+}
+p:empty {
+  column-count: ;
+  column-gap: ;
+  column-fill: ;
+  column-rule: ;
+  column-span: ;
+  column-width: ;
+  columns: ;
+  content: ;
+  cursor: ;
+  direction: ;
+  display: ;
+  empty-cells: ;
+  float: ;
+  font: ;
+  font-family: ;
+  font-size: ;
+  font-variant: ;
+  font-weight: ;
+  height: ;
+  inset: ;
+  left: ;
+  letter-spacing: ;
+  list-style: ;
+  margin: ;
+  margin-block: ;
+  margin-inline: ;
+  max-height: ;
+  max-width: ;
+  min-height: ;
+  min-width: ;
+  opacity: ;
+  outline: ;
+  outline-offset: ;
+  overflow: ;
+  padding: ;
+  padding-block: ;
+  padding-inline: ;
+  perspective: ;
+  pointer-events: ;
+  position: ;
+  quotes: ;
+  resize: ;
+  right: ;
+  table-layout: ;
+  text-align: ;
+  text-decoration: ;
+  text-emphasis: ;
+  text-indent: ;
+  text-shadow: ;
+  text-transform: ;
+  top: ;
+  user-select: ;
+  vertical-align: ;
+  visibility: ;
+  white-space: ;
+  word-spacing: ;
+  writing-mode: ;
+}
+p:first-child {
+}
+p::first-letter {
+}
+p::first-line {
+}
+input:focus {
+}
+a:hover {
+}
+input:in-range {
+}
+p:last-child {
+}
+a:link {
+}
+::marker {
+}
+:not(p) {
+}
+p:nth-child() {
+}
+p:nth-last-child() {
+}
+input:optional {
+}
+input:out-of-range {
+}
+input::placeholder {
+}
+input:read-only {
+}
+input:read-write {
+}
+input:required {
+}
+:root {
+  accent-color: ;
+  all: ;
+}
+::selection {
+}
+:target {
+}
+a:visited {
+}
